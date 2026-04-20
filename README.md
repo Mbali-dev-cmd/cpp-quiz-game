@@ -19,5 +19,5 @@ A console-based quiz game written in C++ that asks users personality-based quest
 2. Run the program
 3. Answer the questions
 
-# Arthor 
+# Author 
 Mbali Ncamphalala
